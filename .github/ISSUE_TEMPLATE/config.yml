@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: DGTL PROS Free Discord Community
+    url: https://discord.gg/zKxDuWM6hN
+    about: Ask setup questions, find collaborators, and discuss ideas with fellow AI engineers.
+  - name: Security Vulnerability Disclosure
+    url: https://github.com/dgtlpros/.github/blob/main/SECURITY.md
+    about: Never open public issues for security bugs — follow our private reporting policy.

@@ -1,0 +1,39 @@
+name: Feature Request / RFC
+description: Propose a new feature, improvement, or architecture RFC
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Opportunity
+      description: What user or creator problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: How should this work? Include sketches, API ideas, or edge cases if you have them.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Primary Area
+      options:
+        - Web PWA
+        - Shared API / Database
+        - Native Mobile (iOS / Android)
+        - Zivvi PWA Install
+        - Monetization / Open-Book Ledger
+        - Moderation / Safety
+        - Docs / DX
+    validations:
+      required: false
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Willing to Help Build?
+      options:
+        - label: I'd like to contribute a PR for this!
