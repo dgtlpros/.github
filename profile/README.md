@@ -24,8 +24,6 @@ We are starting public contributions with [`open-feed`](https://github.com/dgtlp
 | **SynthPress** | [synthpress.ai](https://synthpress.ai) | Autopilot content pipeline for publishing simultaneously across social platforms and blogs via official APIs. | Private *(Open-sourcing planned)* |
 | **Sandbox University** | [sandboxuniversity.app](https://sandboxuniversity.app) | Community learning platform with locked courses, categorized guides, galleries, and Discord integration. | Private *(Open-sourcing planned)* |
 | **MySocials** | [mysocials.one](https://mysocials.one) | Minimalist 3-photo creator link hub & Top 10 circle — customizable link-in-bio built for creators. | Private *(Open-sourcing planned)* |
-| **GuestOS** | — | White-label direct-booking SaaS engine for vacation rentals & boutique stays (Stripe + iCal sync + editorial guides). | Private *(Open-sourcing planned)* |
-| **Am I Hot? / RoomRate** | — | Social rating & leaderboard app with swipe widgets and creator profile unlocks. | Private *(Open-sourcing planned)* |
 | **DGTL PROS AI Skills & SEO Playbook** | [dgtlpros.com](https://www.dgtlpros.com) | AI agent skills, app-polish workflows, and our 17-pillar SEO/GEO/AEO engineering playbook. | Private *(Open-sourcing planned)* |
 
 *Want early access or to help prep one of these for open source? Join the [DGTL PROS Discord Community](https://discord.gg/zKxDuWM6hN).*
