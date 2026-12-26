@@ -23,7 +23,7 @@ We are starting public contributions with [`open-feed`](https://github.com/dgtlp
 | **Zivvi** | [zivvi.app](https://zivvi.app) | Open-web App Store for discovering indie SaaS & PWAs, semantic search, curated Stacks, and `@zivvi/install` distribution. | Private *(Open-sourcing planned)* |
 | **SynthPress** | [synthpress.ai](https://synthpress.ai) | Autopilot content pipeline for publishing simultaneously across social platforms and blogs via official APIs. | Private *(Open-sourcing planned)* |
 | **Sandbox University** | [sandboxuniversity.app](https://sandboxuniversity.app) | Community learning platform with locked courses, categorized guides, galleries, and Discord integration. | Private *(Open-sourcing planned)* |
-| **MySocials** | [mysocials.one](https://mysocials.one) | Minimalist 3-photo creator link hub & Top 10 circle — customizable link-in-bio built for creators. | Private *(Open-sourcing planned)* |
+| **MySocials** | [mysocials.one](https://mysocials.one) | Free, ad-free personal profile & link hub — keep your followers, customize with HTML/CSS, and manage your page via AI Agent MCP (`/api/mcp`). | Private *(Open-sourcing planned)* |
 | **DGTL PROS AI Skills & SEO Playbook** | [dgtlpros.com](https://www.dgtlpros.com) | AI agent skills, app-polish workflows, and our 17-pillar SEO/GEO/AEO engineering playbook. | Private *(Open-sourcing planned)* |
 
 *Want early access or to help prep one of these for open source? Join the [DGTL PROS Discord Community](https://discord.gg/zKxDuWM6hN).*
@@ -53,6 +53,7 @@ Read the full charter in [`REWARDS.md`](https://github.com/dgtlpros/.github/blob
 ## Connect
 
 - **Website:** [dgtlpros.com](https://www.dgtlpros.com)
+- **MySocials (All Links):** [mysocials.one/dgtlpros](https://mysocials.one/dgtlpros)
 - **Discord:** [discord.gg/zKxDuWM6hN](https://discord.gg/zKxDuWM6hN)
 - **X (Twitter):** [@thedgtlpros](https://x.com/thedgtlpros)
 - **YouTube:** [@dgtlpros](https://www.youtube.com/@dgtlpros)
